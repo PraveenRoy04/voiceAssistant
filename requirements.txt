@@ -1,6 +1,6 @@
-SpeechRecognition
-pyttsx3
-PyAudio
-pywhatkit
-wikipedia
-pyjokes
+SpeechRecognition>=3.10
+PyAudio>=0.2.14
+pyttsx3>=2.90
+pywhatkit>=5.4
+wikipedia>=1.4.0
+pyjokes>=0.6.0
